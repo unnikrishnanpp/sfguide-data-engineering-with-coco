@@ -1,3 +1,4 @@
+-- Supplier-level order, quantity, and revenue metrics from TPCH line items.
 SELECT
     s.s_suppkey                                     AS supplier_key,
     s.s_name                                        AS supplier_name,
